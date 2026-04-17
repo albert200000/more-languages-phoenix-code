@@ -1,14 +1,17 @@
 {
-    "name": "more-languages-for-phoenix-code",
+    "name": "github-albert200000-more-languages-phoenix-code",
     "title": "More Languages for Phoenix Code",
     "description": "A plugin to extend code and markup language support in Phoenix Code using the native CodeMirror language modes. This plugin currently supports syntax highlighting and comment hotkeys for Brainfuck, COBOL, Common Lisp, Cython, D, Django, Fortran, HTTP, IDL, Julia, LaTeX, LiveScript, Mathematica, Pascal, PowerShell, R, reStructuredText (RST/reST), sTeX, Twig, Dockerfile and Swift.",
-    "homepage": "https://github.com/albert200000/more-languages-for-phoenix-code",
+    "homepage": "https://github.com/albert200000/more-languages-phoenix-code",
     "version": "1.0.0",
-    "author": "https://github.com/albert200000",
+    "author": "Albert (https://github.com/albert200000)",
     "license": "AGPLv3",
     "engines": {
         "brackets": ">=2.0.0"
     },
+    "files": [
+        "main.js"
+    ],
     "keywords": [
         ".F",
         ".F03",
